@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - IGT Docs Tools | IGT Tech College</title>
+    <meta name="description" content="Official Terms of Service for IGT Docs Tools (com.igtt.igtpdfeditor) by IGT Tech College. Learn about app licensing, offline document processing, subscriptions, advertisements, and user rights.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="IGT Tech College">
+    <link rel="canonical" href="https://www.igttechcollege.com/igtdocstools-terms-of-service">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.igttechcollege.com/igtdocstools-terms-of-service">
+    <meta property="og:title" content="Terms of Service - IGT Docs Tools">
+    <meta property="og:description" content="Official Terms of Service governing the use of the IGT Docs Tools Android application, subscriptions, and offline document utilities.">
+    <meta property="og:image" content="https://www.igttechcollege.com/images/igt-docs-tools.png">
+
+    <style>
+        :root {
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --green-primary: #10b981;
+            --green-hover: #059669;
+            --yellow-primary: #f59e0b;
+            --yellow-hover: #d97706;
+            --card-border: #e2e8f0;
+            --nav-bg: #0f172a;
+            --nav-text: #f1f5f9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.7;
+        }
+
+        /* Top Navigation */
+        nav {
+            background-color: var(--nav-bg);
+            padding: 12px 24px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 14px;
+            align-items: center;
+            justify-content: center;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        nav ul li a {
+            color: var(--nav-text);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding: 6px 10px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        /* Header Card */
+        .legal-header {
+            background: var(--bg-white);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 40px 32px;
+            margin-bottom: 32px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #ecfdf5;
+            color: var(--green-hover);
+            border: 1px solid #a7f3d0;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 5px 14px;
+            border-radius: 9999px;
+            margin-bottom: 16px;
+        }
+
+        .legal-header h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+
+        .legal-meta {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+        }
+
+        .legal-meta strong {
+            color: #0f172a;
+        }
+
+        .cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .btn-green {
+            background-color: var(--green-primary);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 11px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-green:hover {
+            background-color: var(--green-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-yellow {
+            background-color: var(--yellow-primary);
+            color: #1e293b;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 11px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-yellow:hover {
+            background-color: var(--yellow-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Quick Table of Contents */
+        .toc-card {
+            background: var(--bg-white);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 24px 28px;
+            margin-bottom: 28px;
+        }
+
+        .toc-card h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 8px 18px;
+            list-style: none;
+        }
+
+        .toc-grid a {
+            color: #0f766e;
+            text-decoration: none;
+            font-size: 0.93rem;
+            font-weight: 500;
+        }
+
+        .toc-grid a:hover {
+            text-decoration: underline;
+            color: var(--green-hover);
+        }
+
+        /* Main Terms Card */
+        .terms-body {
+            background: var(--bg-white);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 40px 36px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        .terms-section {
+            padding-bottom: 28px;
+            margin-bottom: 28px;
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .terms-section:last-child {
+            padding-bottom: 0;
+            margin-bottom: 0;
+            border-bottom: none;
+        }
+
+        .terms-section h2 {
+            font-size: 1.38rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+
+        .terms-section h3 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin: 16px 0 8px;
+        }
+
+        .terms-section p {
+            color: #334155;
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+
+        .terms-section ul {
+            padding-left: 22px;
+            margin-bottom: 12px;
+            color: #334155;
+        }
+
+        .terms-section ul li {
+            margin-bottom: 8px;
+        }
+
+        .notice-box {
+            background-color: #f8fafc;
+            border-left: 4px solid var(--green-primary);
+            border-radius: 0 10px 10px 0;
+            padding: 16px 20px;
+            margin: 16px 0;
+        }
+
+        .notice-box.warning {
+            background-color: #fffbeb;
+            border-left-color: var(--yellow-primary);
+        }
+
+        .notice-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-card {
+            background-color: #f8fafc;
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-top: 14px;
+        }
+
+        .contact-card p {
+            margin-bottom: 6px;
+        }
+
+        .contact-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-card a {
+            color: var(--green-hover);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 28px 20px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--card-border);
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: var(--text-muted);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+            color: #0f172a;
+        }
+
+        @media (max-width: 768px) {
+            .legal-header {
+                padding: 28px 20px;
+            }
+            .legal-header h1 {
+                font-size: 1.75rem;
+            }
+            .terms-body {
+                padding: 26px 20px;
+            }
+            nav ul {
+                gap: 8px;
+            }
+            nav ul li a {
+                font-size: 0.82rem;
+                padding: 4px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="igt-docs-tools.html">IGT Docs Tools</a></li>
+            <li><a href="image-tools.html">Edit Image</a></li>
+            <li><a href="software.html">Software</a></li>
+            <li><a href="cv-generator.html">CV Generator</a></li>
+            <li><a href="qrcode-barcode-generator.html">QR &amp; Barcode Generator</a></li>
+            <li><a href="igt-tech-college-apps.html">Apps</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="legal-header">
+            <span class="badge">Legal &amp; Compliance Agreement</span>
+            <h1>Terms of Service for IGT Docs Tools</h1>
+            <p class="legal-meta">
+                <strong>Application:</strong> IGT Docs Tools (Package ID: <code>com.igtt.igtpdfeditor</code>)<br>
+                <strong>Developer / Trader:</strong> IGT Tech College &nbsp;|&nbsp;
+                <strong>Effective Date:</strong> December 15, 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> December 15, 2026
+            </p>
+            <div class="cta-group">
+                <a href="https://play.google.com/store/apps/details?id=com.igtt.igtpdfeditor" target="_blank" rel="noopener noreferrer" class="btn-green">
+                    View App on Google Play
+                </a>
+                <a href="igt-docs-tools.html" class="btn-yellow">
+                    Explore App Features
+                </a>
+            </div>
+        </header>
+
+        <!-- Table of Contents -->
+        <section class="toc-card" aria-label="Table of Contents">
+            <h2>Quick Navigation</h2>
+            <ul class="toc-grid">
+                <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+                <li><a href="#description">2. App Features &amp; Services</a></li>
+                <li><a href="#license">3. License &amp; Permitted Use</a></li>
+                <li><a href="#user-content">4. User Documents &amp; Local Processing</a></li>
+                <li><a href="#subscriptions">5. Premium Subscriptions &amp; Billing</a></li>
+                <li><a href="#ads">6. Third-Party Advertisements</a></li>
+                <li><a href="#permissions">7. Device Permissions</a></li>
+                <li><a href="#ip">8. Intellectual Property Rights</a></li>
+                <li><a href="#disclaimers">9. Disclaimers &amp; AI/OCR Accuracy</a></li>
+                <li><a href="#liability">10. Limitation of Liability</a></li>
+                <li><a href="#consumer-rights">11. Trader Status &amp; Consumer Rights</a></li>
+                <li><a href="#changes-contact">12. Changes &amp; Contact Information</a></li>
+            </ul>
+        </section>
+
+        <!-- Terms Content -->
+        <article class="terms-body">
+
+            <section id="acceptance" class="terms-section">
+                <h2>1. Acceptance of Terms</h2>
+                <p>Welcome to <strong>IGT Docs Tools</strong>, a mobile productivity and document management application published and operated by <strong>IGT Tech College</strong> ("we," "us," or "our"). By downloading, installing, accessing, or using the IGT Docs Tools Android application (package identifier: <code>com.igtt.igtpdfeditor</code>, hereinafter referred to as the "App"), you ("User" or "you") agree to be bound by these Terms of Service ("Terms").</p>
+                <p>If you do not agree to all of the provisions set forth in these Terms, you must not download, install, or use the App. By using the App, you represent that you are at least 13 years of age (or the minimum legal age required in your country or region to consent to digital services) or that you have obtained verifiable consent from a parent or legal guardian.</p>
+            </section>
+
+            <section id="description" class="terms-section">
+                <h2>2. Description of App Features &amp; Services</h2>
+                <p>IGT Docs Tools is an all-in-one Android document productivity suite designed primarily for on-device execution. Depending on your version and subscription tier, the App provides the following features:</p>
+                <ul>
+                    <li><strong>PDF Reader &amp; Full PDF Editor:</strong> View, annotate, highlight, draw, add text, insert digital signatures, apply stamps, and place watermarks on PDF documents.</li>
+                    <li><strong>Smart Document Scanner &amp; OCR:</strong> Capture physical pages via device camera and extract selectable text using on-device Optical Character Recognition (OCR).</li>
+                    <li><strong>Office Document Suite:</strong> Inspect and handle Microsoft Word (<code>.docx</code>/<code>.doc</code>), Excel (<code>.xlsx</code>/<code>.xls</code>), PowerPoint (<code>.pptx</code>/<code>.ppt</code>), and plain text (<code>.txt</code>) files.</li>
+                    <li><strong>Offline AI Document Assistant:</strong> Perform on-device document summarization, insight extraction, and voice/text productivity tasks without uploading document contents to external servers.</li>
+                    <li><strong>CV &amp; Resume Builder:</strong> Create, customize, preview, and export formatted PDF resumes and CVs.</li>
+                    <li><strong>File Converters &amp; PDF Utilities:</strong> Convert between PDF, Office, and image formats; merge, split, crop, compress, lock, and unlock PDF documents.</li>
+                    <li><strong>Security Vault &amp; Notes Whiteboard:</strong> Store sensitive documents inside an access-controlled local vault and sketch ideas on the whiteboard utility.</li>
+                </ul>
+            </section>
+
+            <section id="license" class="terms-section">
+                <h2>3. License Grant &amp; Acceptable Use</h2>
+                <p>Subject to your ongoing compliance with these Terms, IGT Tech College grants you a limited, non-exclusive, non-transferable, revocable license to download, install, and use IGT Docs Tools on an Android device that you own or control for personal, educational, or internal business purposes.</p>
+                <h3>Prohibited Conduct</h3>
+                <p>You agree that you will not:</p>
+                <ul>
+                    <li>Reverse-engineer, decompile, disassemble, or attempt to derive the source code of the App, except where expressly permitted by mandatory applicable law.</li>
+                    <li>Bypass, disable, or tamper with advertising mechanisms, subscription verification, Google Play Billing checks, or security controls.</li>
+                    <li>Redistribute, resell, rent, lease, sublicense, or republish modified versions of the App APK without our prior written authorization.</li>
+                    <li>Use the App to create, forge, alter, or distribute fraudulent, unlawful, defamatory, or infringing documents, signatures, or certificates.</li>
+                </ul>
+            </section>
+
+            <section id="user-content" class="terms-section">
+                <h2>4. User Documents, Local Processing &amp; Password Responsibility</h2>
+                <p>You retain <strong>100% ownership and all intellectual property rights</strong> over every document, scan, signature, resume, note, and file that you import, create, edit, or export using IGT Docs Tools.</p>
+                <div class="notice-box">
+                    <p><strong>On-Device Processing:</strong> Document editing, PDF conversion, compression, OCR scanning, and offline AI processing are performed locally on your Android device. We do not claim ownership of your files and do not require an account login to use core document features.</p>
+                </div>
+                <div class="notice-box warning">
+                    <p><strong>Security Vault &amp; Encryption Passwords:</strong> Because IGT Docs Tools encrypts locked PDFs and Security Vault entries locally without transmitting your passwords to a remote server, <strong>we cannot recover lost or forgotten passwords or PINs</strong>. You are solely responsible for backing up important files and safely remembering any encryption credentials you set.</p>
+                </div>
+            </section>
+
+            <section id="subscriptions" class="terms-section">
+                <h2>5. Premium Subscriptions, Payments &amp; Cancellations</h2>
+                <p>While core features of IGT Docs Tools are available free of charge with advertisements, you may choose to subscribe to the <strong>IGT Document Pro Pack</strong> monthly subscription (Product ID: <code>igt_pdf_editor_premium_monthly</code>, currently listed at <strong>$3.00 USD per month</strong> or the equivalent price in your local currency as displayed in Google Play).</p>
+                <ul>
+                    <li><strong>Payment Processing:</strong> All subscription payments are processed exclusively through <strong>Google Play Billing</strong> using your Google Play account. We do not collect or store your credit card or banking details.</li>
+                    <li><strong>Auto-Renewal:</strong> Unless canceled at least 24 hours before the end of the current billing period, your monthly subscription automatically renews through Google Play at the applicable subscription rate.</li>
+                    <li><strong>Managing &amp; Canceling Subscriptions:</strong> You can view, manage, or cancel your subscription at any time via your <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong> settings. Canceling prevents future renewals while allowing access until the end of your current paid billing cycle.</li>
+                    <li><strong>Refunds:</strong> Refund requests are governed by Google Play's standard refund policies and applicable local consumer protection laws.</li>
+                </ul>
+            </section>
+
+            <section id="ads" class="terms-section">
+                <h2>6. Advertisements &amp; Third-Party Services</h2>
+                <p>The free version of IGT Docs Tools is supported by advertisements served through third-party ad mediation partners, including the <strong>Appodeal SDK</strong>. Active Premium subscribers do not receive banner or interstitial advertisements.</p>
+                <p>Advertisements displayed in the free tier may promote third-party apps, websites, or services. We do not endorse and are not responsible for the content, accuracy, privacy practices, or offerings of third-party advertisers. Any interactions or transactions between you and an advertiser are strictly between you and that third party.</p>
+            </section>
+
+            <section id="permissions" class="terms-section">
+                <h2>7. Device Permissions</h2>
+                <p>To deliver specific features, the App may request access to certain device capabilities, which you can manage or revoke at any time in your Android system settings:</p>
+                <ul>
+                    <li><strong>Camera:</strong> Used strictly when you capture paper documents with the Document Scanner &amp; OCR tools.</li>
+                    <li><strong>Microphone / Record Audio:</strong> Used only when you actively invoke voice input or speech features in the Offline AI assistant.</li>
+                    <li><strong>Storage / Media Access:</strong> Used to read, edit, and save PDFs, Office files, and exported documents on your device.</li>
+                    <li><strong>Network &amp; Internet Access:</strong> Used to verify Google Play Billing subscriptions, load advertisements for non-premium users, and open external links you tap.</li>
+                    <li><strong>Notifications:</strong> Used for task status alerts and essential app updates when enabled.</li>
+                </ul>
+            </section>
+
+            <section id="ip" class="terms-section">
+                <h2>8. Intellectual Property Rights</h2>
+                <p>All software code, user interface designs, graphics, logos, icons, trademarks ("IGT Docs Tools", "IGT Tech College"), documentation, and bundled templates (excluding your user-generated content) are the exclusive intellectual property of <strong>IGT Tech College</strong> and its licensors, protected under applicable copyright and trademark laws.</p>
+            </section>
+
+            <section id="disclaimers" class="terms-section">
+                <h2>9. Disclaimers &amp; Accuracy of Tools</h2>
+                <p>To the maximum extent permitted by applicable law, the App is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
+                <ul>
+                    <li><strong>OCR &amp; Offline AI Output:</strong> Text extracted via Optical Character Recognition (OCR) and summaries generated by on-device AI tools depend on image clarity, lighting, and document formatting. Always verify critical figures, legal text, and professional documents before relying on them.</li>
+                    <li><strong>Electronic Signatures:</strong> Digital signature drawings and stamps created within the App are provided as visual annotation tools. You are responsible for confirming whether an electronic signature satisfies legal or regulatory formalities in your jurisdiction.</li>
+                </ul>
+            </section>
+
+            <section id="liability" class="terms-section">
+                <h2>10. Limitation of Liability</h2>
+                <p>To the fullest extent permitted by applicable law, IGT Tech College and its developers, affiliates, and partners shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, documents, profits, or business interruption arising out of or relating to your use or inability to use the App.</p>
+                <p>Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable mandatory law (such as liability for death or personal injury caused by negligence, fraud, or statutory consumer rights).</p>
+            </section>
+
+            <section id="consumer-rights" class="terms-section">
+                <h2>11. Trader Status &amp; Statutory Consumer Rights</h2>
+                <p>In accordance with Google Play transparency requirements and applicable consumer protection frameworks (including users located in the European Economic Area (EEA) and the United Kingdom (UK)), IGT Tech College operates as a trader with respect to IGT Docs Tools and its paid subscription offerings.</p>
+                <p>If you reside in the EEA, the UK, or another jurisdiction with mandatory consumer protection laws, nothing in these Terms affects your statutory rights under local consumer law, including legal guarantees of conformity for digital content and services.</p>
+            </section>
+
+            <section id="changes-contact" class="terms-section">
+                <h2>12. Modifications to Terms &amp; Contact Information</h2>
+                <p>We may update these Terms of Service from time to time to reflect improvements to IGT Docs Tools, changes in subscription pricing, or updated legal requirements. When we update these Terms, we will revise the "Last Updated" date at the top of this page. Continued use of the App after changes take effect constitutes your acceptance of the updated Terms.</p>
+                <p>If you have any questions, support requests, or legal inquiries regarding these Terms of Service or IGT Docs Tools, please contact us:</p>
+                <div class="contact-card">
+                    <p><strong>Developer / Publisher:</strong> IGT Tech College</p>
+                    <p><strong>Application:</strong> IGT Docs Tools (<code>com.igtt.igtpdfeditor</code>)</p>
+                    <p><strong>Email:</strong> <a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a></p>
+                    <p><strong>Official Website:</strong> <a href="https://www.igttechcollege.com" target="_blank" rel="noopener noreferrer">https://www.igttechcollege.com</a></p>
+                    <p><strong>Contact Page:</strong> <a href="https://www.igttechcollege.com/contact.html" target="_blank" rel="noopener noreferrer">https://www.igttechcollege.com/contact.html</a></p>
+                </div>
+            </section>
+
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 IGT Tech College. All Rights Reserved. &nbsp;|&nbsp; <a href="igt-docs-tools.html">IGT Docs Tools</a> &nbsp;|&nbsp; <a href="contact.html">Contact Us</a> &nbsp;|&nbsp; <a href="about-us.html">About Us</a></p>
+    </footer>
+
+</body>
+</html>
