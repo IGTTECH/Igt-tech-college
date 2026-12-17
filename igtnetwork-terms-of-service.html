@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IGT Network — Terms of Service</title>
+  <meta name="description" content="Official Terms of Service for IGT Network (com.igtnetwork.app), developed by Seth Iradukunda and powered by IGT TECH COLLEGE. Contact: info.igttech@gmail.com.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="IGT Network — Terms of Service">
+  <meta property="og:description" content="Official Terms of Service, Trader Disclosure, Permissions, and Google Play Billing terms for the IGT Network Android and Web application.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --canvas: #F8F9FB;
+      --surface: #FFFFFF;
+      --surface-subtle: #F1F4F9;
+      --ink-primary: #111827;
+      --ink-secondary: #374151;
+      --ink-muted: #6B7280;
+      --accent: #1E3A8A;
+      --accent-hover: #172554;
+      --accent-soft: #EFF4FF;
+      --border-hairline: #E5E7EB;
+      --border-strong: #D1D5DB;
+      --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-prose: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --shadow-card: 0 1px 3px rgba(17, 24, 39, 0.04), 0 1px 2px rgba(17, 24, 39, 0.02);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-ui);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Top Bar Contract: 3-zone single row */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-ui);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .brand-wordmark:hover {
+      text-decoration: none;
+      color: var(--accent);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-nav a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .header-nav a:hover {
+      color: var(--ink-primary);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .header-action {
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 16px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 600;
+      color: #FFFFFF;
+      background-color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-subtle);
+      border-color: var(--ink-muted);
+    }
+
+    /* Main Institutional Document Container */
+    .page-shell {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+
+    .doc-header {
+      max-width: 780px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-hairline);
+      margin-bottom: 40px;
+    }
+
+    .doc-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .doc-title {
+      font-family: var(--font-ui);
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--ink-primary);
+      margin: 0 0 16px 0;
+      text-wrap: balance;
+    }
+
+    .doc-subtitle {
+      font-family: var(--font-prose);
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      margin: 0 0 20px 0;
+      max-width: 65ch;
+    }
+
+    /* Zero-pill unboxed metadata strip */
+    .doc-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .doc-meta strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .meta-sep {
+      color: var(--border-strong);
+      user-select: none;
+    }
+
+    /* Asymmetric Two-Column Reading Canvas */
+    .doc-grid {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    /* Sticky Table of Contents */
+    .toc-aside {
+      position: sticky;
+      top: 84px;
+      padding-right: 16px;
+    }
+
+    .toc-heading {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin: 0 0 12px 0;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .toc-list li {
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .toc-link {
+      display: block;
+      padding: 9px 4px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 150ms cubic-bezier(0.16, 1, 0.3, 1), padding-left 150ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .toc-link:hover {
+      color: var(--accent);
+      text-decoration: none;
+      padding-left: 8px;
+    }
+
+    .toc-link.is-active {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .toc-contact-note {
+      margin-top: 20px;
+      padding: 16px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .toc-contact-note strong {
+      display: block;
+      color: var(--ink-primary);
+      margin-bottom: 4px;
+    }
+
+    /* Main Document Sheet */
+    .doc-article {
+      background-color: var(--surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      padding: 44px 48px;
+    }
+
+    .prose-container {
+      max-width: 68ch;
+    }
+
+    .summary-callout {
+      padding: 20px 24px;
+      background-color: var(--accent-soft);
+      border: 1px solid #DBEAFE;
+      border-radius: var(--radius-sm);
+      margin-bottom: 36px;
+    }
+
+    .summary-callout-title {
+      font-family: var(--font-ui);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 6px 0;
+    }
+
+    .summary-callout p {
+      font-family: var(--font-prose);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--ink-primary);
+      margin: 0;
+    }
+
+    .terms-section {
+      padding-top: 28px;
+      margin-top: 28px;
+      border-top: 1px solid var(--border-hairline);
+      scroll-margin-top: 84px;
+    }
+
+    .terms-section:first-of-type {
+      padding-top: 0;
+      margin-top: 0;
+      border-top: none;
+    }
+
+    .terms-section h2 {
+      font-family: var(--font-ui);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink-primary);
+      margin: 0 0 14px 0;
+      line-height: 1.3;
+    }
+
+    .terms-section h3 {
+      font-family: var(--font-ui);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin: 20px 0 8px 0;
+    }
+
+    .terms-section p {
+      font-family: var(--font-prose);
+      font-size: 16.5px;
+      line-height: 1.75;
+      color: var(--ink-secondary);
+      margin: 0 0 14px 0;
+    }
+
+    .terms-section ul,
+    .terms-section ol {
+      font-family: var(--font-prose);
+      font-size: 16px;
+      line-height: 1.72;
+      color: var(--ink-secondary);
+      margin: 0 0 16px 0;
+      padding-left: 22px;
+    }
+
+    .terms-section li {
+      margin-bottom: 8px;
+    }
+
+    .terms-section li strong {
+      font-family: var(--font-ui);
+      font-size: 14.5px;
+      color: var(--ink-primary);
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: var(--ink-primary);
+    }
+
+    /* Definition Metadata Grid for Trader Status & Permissions */
+    .info-dl {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: 0;
+      border-top: 1px solid var(--border-hairline);
+      margin: 16px 0 20px 0;
+      font-size: 14px;
+    }
+
+    .info-dl dt {
+      padding: 11px 12px 11px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .info-dl dd {
+      margin: 0;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+      word-break: break-word;
+    }
+
+    .contact-card {
+      margin-top: 20px;
+      padding: 24px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-details {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .contact-details strong {
+      color: var(--ink-primary);
+    }
+
+    .copy-feedback {
+      font-size: 12px;
+      font-weight: 600;
+      color: #065F46;
+      margin-left: 8px;
+      opacity: 0;
+      transition: opacity 150ms ease;
+    }
+
+    .copy-feedback.is-visible {
+      opacity: 1;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-hairline);
+      background-color: var(--surface);
+      padding: 28px 24px;
+    }
+
+    .footer-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 960px) {
+      .doc-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .toc-aside {
+        position: static;
+        padding-right: 0;
+      }
+
+      .doc-article {
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .header-nav {
+        display: none;
+      }
+
+      .header-inner {
+        padding: 12px 16px;
+      }
+
+      .page-shell {
+        padding: 28px 16px 48px;
+      }
+
+      .doc-article {
+        padding: 24px 18px;
+      }
+
+      .info-dl {
+        grid-template-columns: 1fr;
+      }
+
+      .info-dl dt {
+        border-bottom: none;
+        padding-bottom: 2px;
+      }
+
+      .info-dl dd {
+        padding-top: 2px;
+      }
+    }
+
+    /* Print Styling for Clean PDF / Paper Output */
+    @media print {
+      .site-header,
+      .toc-aside,
+      .header-action,
+      .btn-secondary,
+      .copy-feedback {
+        display: none !important;
+      }
+
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+
+      .page-shell {
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .doc-grid {
+        display: block;
+      }
+
+      .doc-article {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      .prose-container {
+        max-width: 100%;
+      }
+
+      .site-footer {
+        border-top: 1px solid #CCCCCC;
+        padding: 16px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar (Strict 3-Zone Header) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-wordmark">IGT Network</a>
+
+      <nav class="header-nav" aria-label="Document sections">
+        <a href="#acceptance">Overview</a>
+        <a href="#permissions">Permissions &amp; VPN</a>
+        <a href="#subscriptions">Subscriptions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-action">
+        <button type="button" class="btn-primary" id="printTermsBtn">Print Terms</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page-shell">
+    <!-- Document Header -->
+    <div class="doc-header">
+      <div class="doc-kicker">Legal Agreement &amp; Service Terms</div>
+      <h1 class="doc-title">IGT Network Terms of Service</h1>
+      <p class="doc-subtitle">
+        These Terms of Service govern your access to and use of the IGT Network mobile application, diagnostic tools, local firewall controls, and related web services operated by Seth Iradukunda and IGT TECH COLLEGE.
+      </p>
+      <div class="doc-meta">
+        <span>Application: <strong>IGT Network</strong> (<code>com.igtnetwork.app</code>)</span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>Effective: <strong>December 16, 2026</strong></span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>Last Updated: <strong>December 16, 2026</strong></span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>Contact: <a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a></span>
+      </div>
+    </div>
+
+    <div class="doc-grid">
+      <!-- Left Sticky Table of Contents -->
+      <aside class="toc-aside" aria-label="Table of contents">
+        <h2 class="toc-heading">Contents</h2>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#acceptance">01. Acceptance of Terms</a></li>
+          <li><a class="toc-link" href="#trader">02. Trader &amp; Developer Identity</a></li>
+          <li><a class="toc-link" href="#services">03. Scope of Application Features</a></li>
+          <li><a class="toc-link" href="#permissions">04. Local VPN &amp; Device Permissions</a></li>
+          <li><a class="toc-link" href="#diagnostics">05. Diagnostic Tools &amp; AI Advisory</a></li>
+          <li><a class="toc-link" href="#acceptable-use">06. Acceptable Use &amp; Restrictions</a></li>
+          <li><a class="toc-link" href="#advertising">07. Free Tier &amp; Advertising</a></li>
+          <li><a class="toc-link" href="#subscriptions">08. Pro Subscriptions &amp; Billing</a></li>
+          <li><a class="toc-link" href="#eea-uk">09. EEA &amp; UK Consumer Rights</a></li>
+          <li><a class="toc-link" href="#intellectual-property">10. Intellectual Property</a></li>
+          <li><a class="toc-link" href="#privacy">11. Privacy &amp; Local Storage</a></li>
+          <li><a class="toc-link" href="#third-party">12. Third-Party Services</a></li>
+          <li><a class="toc-link" href="#warranties">13. Disclaimers &amp; Availability</a></li>
+          <li><a class="toc-link" href="#liability">14. Limitation of Liability</a></li>
+          <li><a class="toc-link" href="#contact">15. Amendments &amp; Contact</a></li>
+        </ul>
+
+        <div class="toc-contact-note">
+          <strong>Trader Support</strong>
+          Questions regarding these Terms, Google Play Billing, or compliance may be sent to <a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a>.
+        </div>
+      </aside>
+
+      <!-- Main Legal Prose Document -->
+      <article class="doc-article">
+        <div class="prose-container">
+          <div class="summary-callout">
+            <h2 class="summary-callout-title">Key Operating Principle</h2>
+            <p>
+              IGT Network performs network diagnostics, data monitoring, and rootless firewall packet filtering locally on your device. By downloading, installing, or using IGT Network on Google Play or via the web platform, you agree to be bound by these Terms of Service.
+            </p>
+          </div>
+
+          <section id="acceptance" class="terms-section">
+            <h2>01. Acceptance of Terms</h2>
+            <p>
+              These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "you", or "your") and the developer and operator of <strong>IGT Network</strong> ("we", "us", or "our"). These Terms apply specifically to the IGT Network mobile application (<code>com.igtnetwork.app</code>) distributed on Google Play and its associated online diagnostic utilities.
+            </p>
+            <p>
+              By installing, accessing, or using IGT Network, you confirm that you have read, understood, and agree to comply with these Terms and our Privacy Policy. If you do not agree to any provision of these Terms, you must discontinue use and uninstall the application immediately.
+            </p>
+            <p>
+              You must be at least 13 years of age (or the minimum legal age of digital consent in your jurisdiction) to use IGT Network. If you are under the age of majority in your region, you confirm that your parent or legal guardian has reviewed and consented to these Terms on your behalf.
+            </p>
+          </section>
+
+          <section id="trader" class="terms-section">
+            <h2>02. Trader &amp; Developer Identity</h2>
+            <p>
+              In accordance with Google Play Console trader transparency requirements and international consumer protection regulations, the official trader and developer details for IGT Network are provided below:
+            </p>
+            <dl class="info-dl">
+              <dt>Application Name</dt>
+              <dd>IGT Network (<code>com.igtnetwork.app</code>)</dd>
+              <dt>Developer / Trader</dt>
+              <dd>Seth Iradukunda</dd>
+              <dt>Organization / Brand</dt>
+              <dd>IGT TECH COLLEGE</dd>
+              <dt>Official Support Email</dt>
+              <dd><a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a></dd>
+              <dt>Distribution Platform</dt>
+              <dd>Google Play Store &amp; Official IGT Network Web Portal</dd>
+            </dl>
+          </section>
+
+          <section id="services" class="terms-section">
+            <h2>03. Scope of Application Features</h2>
+            <p>
+              IGT Network provides network diagnostics, bandwidth governance, tethering management, and on-device security controls across four integrated modules:
+            </p>
+            <ul>
+              <li><strong>Network Diagnostics:</strong> Internet Speed Test, Wi-Fi Analyzer, Network Scanner, IP Tools &amp; Lookup, Port Scanner, Ping Tool, Traceroute Path, DNS Tools, WHOIS Lookup, Website Safety &amp; Vulnerability Checker, Network Calculator, Router Login Finder, Outage Checker, Signal Monitor, Quality Tests, and One-Tap Diagnostics.</li>
+              <li><strong>Data Management:</strong> Smart Data Usage Monitor, App Data Consumption rankings, AI Data Saver Advisor, Daily Data Budget Plans, Data Usage Prediction, Data Leak Detector, Roaming Warning Rules, and Battery &amp; Network Analysis.</li>
+              <li><strong>Hotspot &amp; Tethering Tools:</strong> Hotspot Dashboard, Connected Device Lists, Unknown Device Alerts, Per-Device Data Counters, Timer Limits, Battery Protection, Hotspot Security Checker, QR Wi-Fi Generator, and Password Generator.</li>
+              <li><strong>Security &amp; Smart Firewall:</strong> Rootless Local VPN Smart Firewall, App Internet Scheduler, Wi-Fi vs. Mobile Rules, Malware Domain Shield, Country/Domain Blocking, Ad &amp; Tracker Blocking, Privacy Score, VPN &amp; Leak Detection, Secure DNS (DoH/DoT), AI Network Assistant, Technician Mode Panel, and Educational Hub.</li>
+            </ul>
+          </section>
+
+          <section id="permissions" class="terms-section">
+            <h2>04. Local VPN Service &amp; Device Permissions</h2>
+            <p>
+              To execute local packet filtering, traffic accounting, and hardware telemetry, IGT Network requests specific Android operating system permissions. Use of these permissions is strictly governed as follows:
+            </p>
+            <ul>
+              <li><strong>Local Android VPN Service (<code>BIND_VPN_SERVICE</code>):</strong> Creates an on-device loopback VPN tunnel strictly to enforce your firewall blocklists, app-level internet schedules, and domain filters locally. IGT Network does not route your personal traffic through external remote VPN servers, nor does it decrypt or sell browsing content.</li>
+              <li><strong>Installed Applications List (<code>QUERY_ALL_PACKAGES</code>):</strong> Used locally to display installed applications so you may choose which apps are permitted or blocked from accessing Wi-Fi or cellular data.</li>
+              <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used locally to compute per-app foreground and background data consumption metrics.</li>
+              <li><strong>Network, Wi-Fi &amp; Phone State (<code>ACCESS_WIFI_STATE</code>, <code>READ_PHONE_STATE</code>):</strong> Used exclusively to read Wi-Fi signal metrics (RSSI, frequency, channel) and cellular carrier connectivity status. IGT Network does not collect personal phone numbers or IMEI numbers.</li>
+              <li><strong>Boot &amp; Foreground Alerts (<code>RECEIVE_BOOT_COMPLETED</code>, <code>POST_NOTIFICATIONS</code>):</strong> Used to restore local firewall protection upon device restart (for Pro users) or issue local data/security notifications.</li>
+            </ul>
+          </section>
+
+          <section id="diagnostics" class="terms-section">
+            <h2>05. Diagnostic Tools, Website Checker &amp; AI Advisory</h2>
+            <p>
+              Diagnostic utilities—including the Port Scanner, Network Scanner, Wi-Fi Analyzer, and Website Safety &amp; Vulnerability Checker—are designed strictly for testing networks, devices, and web servers that you own or have explicit legal authorization to audit.
+            </p>
+            <p>
+              Security ratings, vulnerability reports, and AI recommendations generated by the Website Checker, AI Network Assistant, AI Data Advisor, AI Hotspot Assistant, or AI Firewall Configurator are provided for informational and educational purposes only. While we strive for technical accuracy, automated security scores and AI responses do not constitute formal legal compliance certification or guaranteed protection against all cyber threats.
+            </p>
+          </section>
+
+          <section id="acceptable-use" class="terms-section">
+            <h2>06. Acceptable Use &amp; Restrictions</h2>
+            <p>You agree to use IGT Network responsibly and in compliance with all applicable local, national, and international laws. You agree that you will <strong>not</strong>:</p>
+            <ol>
+              <li>Use the Network Scanner, Port Scanner, Ping Tool, or Website Checker to conduct unauthorized reconnaissance, denial-of-service probes, or security attacks against third-party systems without written permission from the system owner.</li>
+              <li>Decompile, reverse engineer, disassemble, or attempt to extract the source code or bypass licensing/subscription verification mechanisms of IGT Network, except to the extent permitted by mandatory law.</li>
+              <li>Distribute modified, tampered, or cracked APK binaries of IGT Network, or use automated bots to abuse backend diagnostic lookup endpoints (WHOIS/RDAP or Website Checker inspection routes).</li>
+              <li>Use the application in any manner that violates Google Play Developer Program Policies or infringes the rights of others.</li>
+            </ol>
+          </section>
+
+          <section id="advertising" class="terms-section">
+            <h2>07. Free Tier &amp; Third-Party Advertising</h2>
+            <p>
+              The free version of IGT Network is supported by advertisements delivered through third-party ad mediation networks (including Appodeal and its integrated partners). When you use the free tier, these third-party networks may process your device Advertising ID (<code>AD_ID</code>), approximate IP-based location, and ad interaction metrics in accordance with their own privacy policies.
+            </p>
+            <p>
+              You may manage or reset your Advertising ID or opt out of personalized advertising at any time within your Android system settings, or remove advertisements entirely by upgrading to IGT Network Pro.
+            </p>
+          </section>
+
+          <section id="subscriptions" class="terms-section">
+            <h2>08. Pro Subscriptions &amp; Google Play Billing</h2>
+            <p>
+              IGT Network offers optional paid subscriptions and in-app upgrades ("IGT Network Pro" / "Premium") that unlock advanced features such as an ad-free experience, automated firewall startup on device boot, Website Safety &amp; Vulnerability audit exports, Network Scanner, Port Scanner, Technician Mode PDF reporting, and full Educational Hub access.
+            </p>
+            <ul>
+              <li><strong>Payment Processing:</strong> All purchases and recurring subscriptions are billed and processed securely by <strong>Google Play Billing</strong>. We do not collect or store your credit card numbers or banking credentials.</li>
+              <li><strong>Auto-Renewal:</strong> Unless canceled at least 24 hours before the end of the current billing period, subscriptions automatically renew via your Google Play account at the rate disclosed at the time of purchase.</li>
+              <li><strong>Cancellation:</strong> You may manage or cancel your subscription at any time via the <em>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em> menu. Cancellation takes effect at the end of your current billing cycle.</li>
+              <li><strong>Refunds:</strong> Refund requests are handled in accordance with Google Play's standard refund policies and applicable consumer protection laws. For billing inquiries, you may contact Google Play Support or reach us at <a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a>.</li>
+            </ul>
+          </section>
+
+          <section id="eea-uk" class="terms-section">
+            <h2>09. EEA &amp; UK Consumer Protection Notice</h2>
+            <p>
+              Because trader status applies to IGT Network, users residing in the European Economic Area (EEA) and the United Kingdom (UK) retain all mandatory statutory rights provided under applicable EU and UK consumer protection laws.
+            </p>
+            <p>
+              Nothing in these Terms limits or excludes your statutory right of withdrawal, legal guarantee of conformity for digital content and digital services, or right to remedies under mandatory local consumer legislation. If you purchase digital Pro features for immediate performance, you acknowledge that immediate digital access is initiated upon your confirmation via Google Play checkout.
+            </p>
+          </section>
+
+          <section id="intellectual-property" class="terms-section">
+            <h2>10. Intellectual Property Rights</h2>
+            <p>
+              All software code, user interface designs, branding, trademarks, logos, diagnostic workflows, Educational Hub tutorials, quizzes, and documentation within IGT Network are the intellectual property of <strong>Seth Iradukunda</strong> and <strong>IGT TECH COLLEGE</strong>, protected by copyright and intellectual property laws.
+            </p>
+            <p>
+              We grant you a limited, non-exclusive, non-transferable, revocable license to install and use IGT Network on compatible devices for personal or authorized internal professional diagnostics. Reports and logs you generate using the app (such as Technician Mode PDFs or Website Audit exports) remain yours to share or archive.
+            </p>
+          </section>
+
+          <section id="privacy" class="terms-section">
+            <h2>11. Privacy &amp; Local Data Storage</h2>
+            <p>
+              Your privacy is fundamental to IGT Network. Application configurations, firewall rules, usage logs, and diagnostic histories are stored locally on your device. You may clear stored logs or reset application statistics at any time from the Settings menu or by uninstalling the application.
+            </p>
+            <p>
+              For full details on permissions, local processing, and third-party ad mediation disclosures, please review our <a href="privacy.html">IGT Network Privacy Policy</a>.
+            </p>
+          </section>
+
+          <section id="third-party" class="terms-section">
+            <h2>12. Third-Party Services &amp; External Endpoints</h2>
+            <p>
+              Certain diagnostic features communicate with public infrastructure or third-party endpoints at your explicit request—for example, querying public DNS resolvers (Cloudflare, Google, Quad9), fetching public RDAP/WHOIS domain registration records, inspecting target website HTTP headers in the Website Checker, or verifying subscription status via Google Play Services.
+            </p>
+            <p>
+              We are not responsible for the availability, accuracy, or security practices of third-party websites, DNS providers, or external servers that you choose to test or visit.
+            </p>
+          </section>
+
+          <section id="warranties" class="terms-section">
+            <h2>13. Disclaimers &amp; Service Availability</h2>
+            <p>
+              To the maximum extent permitted by applicable law, IGT Network is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis. While we continuously engineer the app for reliability, we do not warrant that diagnostics, speed measurements, or firewall filtering will be uninterrupted or completely error-free across every Android OEM firmware or carrier restriction.
+            </p>
+            <p>
+              Some mobile device manufacturers enforce aggressive background battery optimization or OS-level restrictions that may limit background monitoring, Wi-Fi scanning frequency, or local VPN persistence unless battery exemptions are granted by the user.
+            </p>
+          </section>
+
+          <section id="liability" class="terms-section">
+            <h2>14. Limitation of Liability</h2>
+            <p>
+              To the fullest extent permitted by applicable law, neither Seth Iradukunda, IGT TECH COLLEGE, nor any contributors to IGT Network shall be liable for any indirect, incidental, special, consequential, or punitive damages—including loss of data, carrier data overage charges, network downtime, or loss of profits—arising out of or related to your use or inability to use the application.
+            </p>
+            <p>
+              In jurisdictions that do not allow the exclusion or limitation of liability for certain damages or consumer statutory rights (including within the EEA and UK), our liability is limited to the maximum extent permitted by mandatory law.
+            </p>
+          </section>
+
+          <section id="contact" class="terms-section">
+            <h2>15. Amendments, Governing Law &amp; Contact Information</h2>
+            <p>
+              We may revise these Terms of Service periodically to reflect new features, legal requirements, or Google Play policy updates. Any changes will be posted directly on this webpage with an updated "Last Updated" date. Continued use of IGT Network after updated Terms take effect constitutes acceptance of the revised Terms.
+            </p>
+            <p>
+              These Terms shall be interpreted in accordance with applicable laws without prejudice to mandatory consumer protection provisions in your country of residence. If any provision of these Terms is held unenforceable, the remaining provisions will remain in full force and effect.
+            </p>
+
+            <div class="contact-card">
+              <div class="contact-details">
+                <strong>Legal &amp; Support Contact</strong><br>
+                Developer: Seth Iradukunda &middot; Organization: IGT TECH COLLEGE<br>
+                Email: <a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a>
+                <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite">Copied to clipboard</span>
+              </div>
+              <button type="button" class="btn-secondary" id="copyEmailBtn">Copy Email</button>
+            </div>
+          </section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 IGT Network &middot; Developed by Seth Iradukunda &middot; Powered by IGT TECH COLLEGE</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="#top">Back to Top</a>
+        <a href="mailto:info.igttech@gmail.com">info.igttech@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const printBtn = document.getElementById('printTermsBtn');
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      const copyBtn = document.getElementById('copyEmailBtn');
+      const copyFeedback = document.getElementById('copyFeedback');
+      if (copyBtn && copyFeedback) {
+        copyBtn.addEventListener('click', function () {
+          const email = 'info.igttech@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(showCopied).catch(fallbackCopy);
+          } else {
+            fallbackCopy();
+          }
+          function fallbackCopy() {
+            const temp = document.createElement('textarea');
+            temp.value = email;
+            temp.setAttribute('readonly', '');
+            temp.style.position = 'absolute';
+            temp.style.left = '-9999px';
+            document.body.appendChild(temp);
+            temp.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(temp);
+            showCopied();
+          }
+          function showCopied() {
+            copyFeedback.classList.add('is-visible');
+            setTimeout(function () {
+              copyFeedback.classList.remove('is-visible');
+            }, 2200);
+          }
+        });
+      }
+
+      // Highlight active TOC link while scrolling
+      const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+      const sections = Array.from(document.querySelectorAll('.terms-section'));
+      if ('IntersectionObserver' in window && tocLinks.length && sections.length) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              tocLinks.forEach(function (link) {
+                if (link.getAttribute('href') === '#' + id) {
+                  link.classList.add('is-active');
+                } else {
+                  link.classList.remove('is-active');
+                }
+              });
+            }
+          });
+        }, {
+          rootMargin: '-18% 0px -70% 0px',
+          threshold: 0
+        });
+
+        sections.forEach(function (section) {
+          observer.observe(section);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
